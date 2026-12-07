@@ -1,0 +1,14 @@
+{
+  "prefix": "baseline",
+  "lora_path": null,
+  "total_samples": 451,
+  "closed_total": 251,
+  "closed_correct": 198,
+  "closed_acc": 0.7888,
+  "open_total": 200,
+  "open_rougeL": 0.1052,
+  "overall_rougeL": 0.4816,
+  "total_time_sec": 241.68,
+  "avg_latency_sec": 0.536,
+  "peak_vram_gb": 15.64
+}

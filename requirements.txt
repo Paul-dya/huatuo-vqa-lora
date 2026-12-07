@@ -1,0 +1,11 @@
+torch>=2.6.0
+torchvision
+transformers>=5.0.0
+accelerate
+peft
+datasets==3.2.0
+qwen-vl-utils
+pillow
+pydicom
+rouge-score
+huggingface_hub

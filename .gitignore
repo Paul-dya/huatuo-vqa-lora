@@ -1,0 +1,11 @@
+models/
+data/
+logs/
+*.safetensors
+*.bin
+*.pt
+*.parquet
+*.jsonl
+__pycache__/
+.DS_Store
+.env

@@ -1,0 +1,14 @@
+{
+  "prefix": "lora_r16",
+  "lora_path": "/public/home/hpc8305230405/huatuo-intern/outputs/lora_vqa_rad",
+  "total_samples": 451,
+  "closed_total": 251,
+  "closed_correct": 198,
+  "closed_acc": 0.7888,
+  "open_total": 200,
+  "open_rougeL": 0.408,
+  "overall_rougeL": 0.6199,
+  "total_time_sec": 176.6,
+  "avg_latency_sec": 0.392,
+  "peak_vram_gb": 15.67
+}
