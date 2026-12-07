@@ -20,6 +20,14 @@
 * **硬件与显存**：单卡 Tesla V100S 32GB，训练总耗时 **5147.53 s（约 1 小时 26 分钟）**，训练峰值显存 **17.15 GB**
 * **Loss 收敛**：`1.4415`（step 25）$\to$ `0.5133`（step 50）$\to$ `0.3104`（epoch 2）$\to$ **`0.1786`**（step 675）
 
+### 典型病例对比（Case Study，ROUGE-L 0.00 $\to$ 1.00）
+
+| 样本 | 问题 | 标准答案 (GT) | Zero-shot 基线输出 | LoRA 微调后输出 |
+|---:|---|---|---|---|
+| `#8` | `is the heart size in this image smaller or larger than if the image was taken ap?` | `smaller` | `Yes.`（受提示词诱导误答为 Yes/No） | **`smaller`** |
+| `#28` | `what bright white structures form an x?` | `lateral ventricles` | `Yes.` | **`lateral ventricles`** |
+| `#41` | `what is the dark structure underneath the skin?` | `fat` | `Yes. The dark structure underneath the skin appears to be a hematoma.`（产生幻觉） | **`fat`** |
+
 ---
 
 ## 2. V100S-32GB 硬件适配关键点
