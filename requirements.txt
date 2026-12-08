@@ -8,4 +8,5 @@ qwen-vl-utils
 pillow
 pydicom
 rouge-score
+gradio
 huggingface_hub
