@@ -79,6 +79,18 @@ TRAIN_JOB=$(sbatch --parsable scripts/run_train_lora.sbatch)
 sbatch --dependency=afterok:$TRAIN_JOB scripts/run_eval_lora.sbatch
 ```
 
+### D. Multimodal Medical RAG Web App (FastAPI + Guideline Citations)
+Closed-loop pipeline: **Image/DICOM Upload $\to$ HuatuoGPT-Vision-7B + LoRA (or OpenAI-compatible Vision API) $\to$ Clinical Guideline Retrieval $\to$ Cited Auxiliary Report**:
+```bash
+# Local GPU mode (uses HuatuoGPT-Vision-7B + LoRA on V100/T4)
+uvicorn rag.server:app --host 0.0.0.0 --port 8000
+
+# Or OpenAI-compatible Vision API mode (e.g., vLLM / cloud gateway)
+VISION_BACKEND=openai OPENAI_BASE=http://127.0.0.1:8001/v1 OPENAI_API_KEY=your_key \
+  uvicorn rag.server:app --host 0.0.0.0 --port 8000
+```
+Open `http://localhost:8000` in your browser to upload `.png/.jpg/.dcm` files, pick a clinical window preset, and inspect retrieved guideline citations.
+
 ---
 
 <a id="中文说明"></a>

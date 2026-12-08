@@ -9,4 +9,8 @@ pillow
 pydicom
 rouge-score
 gradio
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart
+requests>=2.31
 huggingface_hub
